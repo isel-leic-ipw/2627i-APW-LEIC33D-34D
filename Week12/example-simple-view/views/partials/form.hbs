@@ -1,0 +1,16 @@
+<section>
+    <form action="/cars" method="POST">
+        <h3> Form Cars: </h3>
+        <label for="fnameId">Firstname:</label>
+        <input type="text" id="fnameId" name="fname" required>
+        <br><br>
+        <label for="carsId">Choose a car:</label>
+        <select name="cars" id="carsId" required>
+            {{#each carList}}
+                <option value="{{this}}">{{this}}</option>
+            {{/each}}
+        </select>
+        <br><br>
+        <input type="submit" value="Submit">
+    </form>
+</section>
