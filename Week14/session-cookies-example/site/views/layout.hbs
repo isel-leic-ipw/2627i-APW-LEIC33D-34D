@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>{{title}}</title>
+    <link href="{{cssFile}}" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <section class="container">
+        {{> header}}
+
+        {{> nav}}
+
+        <hr>
+
+        <section class="content">
+            {{{body}}}
+        </section>
+
+        <hr>
+
+        {{> footer}}
+    </section>
+</body>
+</html>

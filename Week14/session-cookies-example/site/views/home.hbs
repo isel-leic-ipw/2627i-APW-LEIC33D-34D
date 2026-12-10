@@ -1,0 +1,11 @@
+{{#if user}}
+    <h2>Welcome, {{user.username}}!</h2>
+    <p>You are authenticated with a Session Cookie id.</p>
+    <p><a href="/dashboard">Go to Dashboard</a></p>
+    <form class="logout-form" method="POST" action="/logout">
+        <button type="submit">Logout</button>
+    </form>
+{{else}}
+    <h2>You are not logged in!</h2>
+    <p><a href="/login">Log in</a> or <a href="/register">Register</a> to see the Dashboard.</p>
+{{/if}}

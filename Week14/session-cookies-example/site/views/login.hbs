@@ -1,0 +1,15 @@
+{{#if error}}
+    <p class="error">{{error}}</p>
+{{/if}}
+<form action="/login" method="POST">
+    <p>
+        <label for="usernameId">Username:</label>
+        <input type="text" name="username" id="usernameId" autocomplete="username" required>
+    </p>
+    <p>
+        <label for="passwordId">Password:</label>
+        <input type="password" name="password" id="passwordId" autocomplete="current-password" required>
+    </p>
+    <button type="submit">Login</button>
+    <p>Do not have an account? <a href="/register">Register</a></p>
+</form>

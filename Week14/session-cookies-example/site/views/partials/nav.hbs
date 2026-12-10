@@ -1,0 +1,16 @@
+<nav>
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/dashboard">Dashboard</a></li>
+        {{#if user}}
+            <li>
+                <form action="/logout" method="POST" class="inline-form">
+                    <button type="submit">Logout ({{user.username}})</button>
+                </form>
+            </li>
+        {{else}}
+            <li><a href="/login">Log in</a></li>
+            <li><a href="/register">Register</a></li>
+        {{/if}}
+    </ul>
+</nav>

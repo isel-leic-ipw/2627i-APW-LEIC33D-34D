@@ -1,0 +1,134 @@
+body {
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    background: #f5f6f8;
+    color: #222;
+}
+
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 16px 24px;
+}
+
+header h1 {
+    color: rgb(24, 74, 167);
+    margin-bottom: 4px;
+}
+
+header .subtitle {
+    color: rgb(127, 24, 167);
+    margin-top: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 0;
+    margin: 0;
+}
+
+nav a,
+nav button {
+    display: inline-block;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    background: #e6ebf3;
+    color: rgb(24, 74, 167);
+    border: 1px solid #cfd8e6;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+nav a:hover,
+nav button:hover {
+    background: #d5dfec;
+}
+
+.inline-form {
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+}
+
+.content {
+    padding: 8px 0 16px;
+}
+
+form {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 360px; /* Cresce até 360px, mas encolhe em telemóveis */
+    margin: 0 auto;   /* Centra o formulário horizontalmente */
+    background: #fff;
+    padding: 24px 28px;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px #ccc;
+    
+    /* Organiza os campos internos automaticamente */
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Anula o visual de "cartão" apenas para o form de logout */
+form.logout-form {
+    width: auto;
+    max-width: none;
+    background: transparent;
+    padding: 0;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+    display: inline-block;
+}
+
+form label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+form input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background: rgb(24, 74, 167);
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: rgb(18, 58, 132);
+}
+
+.error {
+    color: #a4262c;
+    background: #fbe9ea;
+    border: 1px solid #f2c1c4;
+    border-radius: 6px;
+    padding: 10px 14px;
+}
+
+code {
+    background: #eef1f5;
+    padding: 2px 4px;
+    border-radius: 4px;
+}
+
+footer {
+    color: gray;
+    padding: 12px 0;
+    font-size: 14px;
+}

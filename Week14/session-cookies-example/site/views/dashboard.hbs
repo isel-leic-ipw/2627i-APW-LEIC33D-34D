@@ -1,0 +1,7 @@
+<h2>Secret Dashboard</h2>
+<p>Hello, {{#if user}}{{user.username}}{{else}}Authenticated User{{/if}}!
+   You are logged in and can view this page.</p>
+<p>This page is protected by the <code>authenticate</code> middleware.</p>
+<form class="logout-form" action="/logout" method="POST">
+    <button type="submit">Logout</button>
+</form>
