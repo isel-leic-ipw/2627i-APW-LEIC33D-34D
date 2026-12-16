@@ -35,3 +35,5 @@ The [Wiki](https://github.com/isel-leic-ipw/2627i-APW-LEIC33D-34D/wiki) contains
     - Groups must consist of 2 to 3 students.
 - [A3 - GAMER-Part2 (group)](https://github.com/isel-leic-ipw/2627i-APW-LEIC31N/wiki/APW_IP-2627-1-A3)
     - Use the same repository of A2.
+- [A4 - GAMER-Part3 (group)](https://github.com/isel-leic-ipw/2627i-APW-LEIC31N/wiki/APW_IP-2627-1-A4)
+    - Use the same repository of A2.
