@@ -112,11 +112,10 @@ function showHome(req, res) {
 
     console.log("req.user:", req.user);
 
-    // Verify if user is authenticated only to show
-    // a personalized home.
     res.render('home', {
-        title: 'Cookie Session Demo',
-        subtitle: 'Home'
+        title: 'Cookie Session Demo | Home',
+        subtitle: 'Home',
+        user: req.user
     });
 }
 
@@ -127,7 +126,8 @@ function showDashboard(req, res) {
     // req.user was attached by the attachSessionUser middleware
     res.render('dashboard', {
         title: 'Cookie Session Demo | Dashboard',
-        subtitle: 'Secret Dashboard'
+        subtitle: 'Secret Dashboard',
+        user: req.user
     });
 }
 
